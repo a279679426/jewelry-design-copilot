@@ -1,15 +1,19 @@
-# jewelry-design-copilot
+# Jewelry Design Copilot
 
-English · [简体中文](README.md)
+[简体中文](README.md) · **English**
 
-**AI workflow for jewelry design.**
+Translate an occasion, material and budget into jewelry concepts. Choose one direction before refining its construction and image brief.
 
-Start with the Skill documentation and a fictional jewelry brief.
+## Quick start
 
-## Getting started
+Load `SKILL.md` and the workflow in a skill-aware client. Describe one occasion, one hard constraint and one element to avoid.
 
-Open the Skill instructions and use appropriate reference material.
+Try “Design silver earrings for commuting. Avoid sharp corners. Compare two silhouettes and their wearability, then wait for a choice before drafting the product image brief.”
 
-## Project entry point
+## Usage notes
 
-[SKILL.md](SKILL.md)
+Text briefs stand on their own. JPG output requires an image tool. Review structure, dimensions and fabrication constraints before prototyping.
+
+## Files and resources
+
+[SKILL.md](SKILL.md) · [references/workflow.md](references/workflow.md) · [references/master-lenses.md](references/master-lenses.md)
