@@ -1,0 +1,6 @@
+interface:
+  display_name: "AI 珠宝设计 JPG"
+  short_description: "选择珠宝大师设计理念，完成原创首饰方向并输出精美设计JPG"
+  default_prompt: "请用 $jewelry-design-copilot 直接引导我选择珠宝设计大师的理念，完成自己的首饰设计并输出 JPG。"
+policy:
+  allow_implicit_invocation: true
