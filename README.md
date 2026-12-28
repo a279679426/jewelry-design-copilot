@@ -1,6 +1,8 @@
 # 珠宝设计助手
 
-**简体中文** · [English](README.en.md)
+**简体中文** · [English](README.en.md) · [项目详情](https://a279679426.github.io/jewelry-design-copilot.html)
+
+## 怎么把预算和佩戴场景写进珠宝设计提示词？
 
 将佩戴场景、材料和预算整理为设计方向，选定一个方案后再细化结构和出图要求。
 

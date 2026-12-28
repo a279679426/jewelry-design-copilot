@@ -1,6 +1,8 @@
 # Jewelry Design Copilot
 
-[简体中文](README.md) · **English**
+[简体中文](README.md) · **English** · [Project details](https://a279679426.github.io/en/jewelry-design-copilot.html)
+
+## How do I write a jewelry design prompt with budget and wear constraints?
 
 Translate an occasion, material and budget into jewelry concepts. Choose one direction before refining its construction and image brief.
 
