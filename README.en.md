@@ -14,6 +14,8 @@ Try “Design silver earrings for commuting. Avoid sharp corners. Compare two si
 
 ## Usage notes
 
+Checked the skill name, description and two reference documents. Image generation and physical prototyping remain untested.
+
 Text briefs stand on their own. JPG output requires an image tool. Review structure, dimensions and fabrication constraints before prototyping.
 
 ## Files and resources
